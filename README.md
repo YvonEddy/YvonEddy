@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Yvon Eddy 👋
 
-<!--
-**YvonEddy/YvonEddy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **M1 Cybersecurity Student** | Passionate about Offensive & Defensive Security
 
-Here are some ideas to get you started:
+## 🛡️ Focus Areas
+- **Offensive Security:** Pentesting, Web Application Security, Network Analysis
+- **Defensive Security:** SIEM, Hardening, Incident Response
+- **Scripting & Tools:** Python, Bash, PowerShell
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚩 CTF & Practice Platforms
+- Root-Me | Hack The Box | TryHackMe
+
+## 🛠️ Tech & Security Tools
+`Python` `Linux/Bash` `Wireshark` `Burp Suite` `Metasploit` `Docker` `Git`
+
+## 📬 Connect with me
+- LinkedIn: www.linkedin.com/in/yvon-ratiarison-aa5971112
+- Email: eddy6green@gmail.com
