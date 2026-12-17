@@ -9,7 +9,7 @@ Je recherche un **stage conventionné de 6 mois à partir d’avril 2027**.
 
 ## Mon parcours
 
-Chez Orange Business, je suivais les incidents du réseau d’accès depuis les premiers tests jusqu’à la validation des interventions sur le terrain. Aujourd’hui en première année de master en cybersécurité à Sharda University, je souhaite mettre cette expérience du diagnostic réseau et de la supervision Linux au service d’une équipe de sécurité.
+Chez Orange Business, je suivais les incidents du réseau d’accès depuis les premiers tests jusqu’à la validation des interventions sur le terrain. Aujourd’hui en première année de master en cybersécurité à Sharda University, je souhaite mettre cette expérience du diagnostic réseau au service d’une équipe de sécurité.
 
 ## Expérience professionnelle
 
@@ -19,29 +19,11 @@ Chez Orange Business, je suivais les incidents du réseau d’accès depuis les 
 - Diagnostiquer les incidents du réseau d’accès et réaliser les tests sur les lignes xDSL, FTTH, FTTO, Business Ethernet, PSTN et RNIS.
 - Coordonner les équipes terrain, les assister à distance et vérifier le résultat de leurs interventions.
 
-### Be YS Outsourcing Services · Help Desk Technician
-*Avril 2022 – décembre 2023*
-
-- Assister les utilisateurs à distance, identifier les pannes et suivre les tickets.
-- Vérifier la qualité du traitement des demandes et le respect des procédures.
-- Accompagner les nouveaux techniciens dans leur prise de poste.
-
-### Blueline · Technical Support IT
-*Février 2017 – mars 2022 · Temps partiel*
-
-- Superviser des infrastructures sous Red Hat Linux et diagnostiquer les pannes.
-- Assurer le support matériel et logiciel de premier niveau et le suivi des demandes clients.
-
-**Missions freelance** · Recherche, saisie et extraction de données ciblées, nettoyage de bases de données avec Microsoft Excel (niveau avancé) et Google Sheets.
-
 ## Formation
 
 | Période | Diplôme ou certificat | Établissement |
 | --- | --- | --- |
 | 2026 – 2028 | M.Sc. in Cyber Security, en cours | Sharda University, Greater Noida, Inde |
-| 2021 – 2022 | Certificate of Completion – Network and System Administrator | NET PRO |
-| 2013 – 2018 | Licence en administration réseau et système informatique | CNTEMAD |
-| 2012 | Baccalauréat technologique | Saint Gabriel Majunga |
 
 ## Cybersécurité et pratique technique
 
@@ -56,7 +38,7 @@ Je développe mes compétences en analyse réseau, sécurité des applications w
 **Seeking a six-month internship under a university agreement starting in April 2027**  
 Cybersecurity · Systems · Networking
 
-I’m a first-year M.Sc. in Cyber Security student at Sharda University in Greater Noida, India. At Orange Business, I followed access network incidents from initial testing through field repairs and service verification. I’d like to bring that troubleshooting experience and my background in Linux monitoring to a security team.
+I’m a first-year M.Sc. in Cyber Security student at Sharda University in Greater Noida, India. At Orange Business, I followed access network incidents from initial testing through field repairs and service verification. I’d like to bring that troubleshooting experience to a security team.
 
 ### Professional experience
 
@@ -66,28 +48,11 @@ I’m a first-year M.Sc. in Cyber Security student at Sharda University in Great
 - Diagnosed access network incidents and tested xDSL, FTTH, FTTO, Business Ethernet, PSTN and ISDN connections.
 - Coordinated field teams, provided remote assistance and verified the results of repairs.
 
-**Be YS Outsourcing Services · Help Desk Technician**  
-*April 2022 – December 2023*
-
-- Provided remote user support, diagnosed faults and tracked tickets.
-- Reviewed ticket handling for quality and compliance with procedures, and helped onboard new technicians.
-
-**Blueline · Technical Support IT**  
-*February 2017 – March 2022 · Part-time*
-
-- Monitored Red Hat Linux infrastructure and diagnosed faults.
-- Provided first-line hardware and software support and followed up on customer requests.
-
-**Freelance data services** · Data research, entry, targeted extraction and database cleanup using advanced Microsoft Excel skills and Google Sheets.
-
 ### Education
 
 | Years | Qualification | Institution |
 | --- | --- | --- |
 | 2026 – 2028 | M.Sc. in Cyber Security, in progress | Sharda University, Greater Noida, India |
-| 2021 – 2022 | Certificate of Completion – Network and System Administrator | NET PRO |
-| 2013 – 2018 | Licence in Network and Computer Systems Administration | CNTEMAD |
-| 2012 | Technological Baccalaureate | Saint Gabriel Majunga |
 
 ### Security practice and tools
 
