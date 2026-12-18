@@ -31,6 +31,12 @@ Je développe mes compétences en analyse réseau, sécurité des applications w
 
 **Scripts et outils** · Python, Bash, PowerShell, Linux, Wireshark, Burp Suite, Metasploit, Docker, Git et outils collaboratifs.
 
+## Projet · Your Takalo Online (YTO)
+
+Je supervise une démo hébergée sur Oracle Cloud. Mes scripts Python et Bash vérifient les services Docker, les sauvegardes PostgreSQL et l’accès public au catalogue. Ils permettent de distinguer une panne de l’application d’un problème de tunnel réseau.
+
+[Consulter les commandes de vérification YTO](YTO/README.md)
+
 ---
 
 ## English
@@ -59,5 +65,11 @@ I’m a first-year M.Sc. in Cyber Security student at Sharda University in Great
 I’m studying network analysis, web application security, penetration testing, system hardening, SIEM monitoring and incident response. I practice on Root-Me, Hack The Box and TryHackMe.
 
 **Scripting and tools** · Python, Bash, PowerShell, Linux, Wireshark, Burp Suite, Metasploit, Docker, Git and collaboration tools.
+
+### Project · Your Takalo Online (YTO)
+
+I monitor a demo hosted on Oracle Cloud. My Python and Bash scripts check Docker services, PostgreSQL backups and public access to the catalogue. They help distinguish an application outage from a network tunnel issue.
+
+[View the YTO monitoring commands](YTO/README.md#english)
 
 [Contact me by email](mailto:eddy6green@gmail.com) · [LinkedIn](https://www.linkedin.com/in/yvon-ratiarison-aa5971112/)
